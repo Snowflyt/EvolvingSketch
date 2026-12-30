@@ -2,6 +2,8 @@
 
 This repository hosts the implementation and benchmarking of Evolving Sketch, an adaptively parameterized time-decaying frequency sketch for online streams.
 
+> [Errata](ERRATA.md) — Corrections to the ICDE 2026 paper.
+
 ## Software Architecture
 
 - Programming Language: C++
